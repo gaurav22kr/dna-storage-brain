@@ -1,0 +1,2 @@
+# DNA Storage Brain v1.0 uses only the Python standard library.
+# Python 3.10 or newer is required.
